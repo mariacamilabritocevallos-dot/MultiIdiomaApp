@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">MehrsprachenApp</string>
+    <string name="saludo">Willkommen</string>
+    <string name="entrar">Eintreten</string>
+    <string name="descripcion_imagen">Bild</string>
+</resources>
